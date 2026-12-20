@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "files": {
+    "arenas/train_arena/aurora/valley.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/valley.png",
+      "version": 1,
+      "size": 3620765,
+      "sha256": "3f7cbcd2ff0d2fe0ded3587ac6648779fc4810f6f17b217e80e9f68a9ddb28bd"
+    }
+  }
+}
