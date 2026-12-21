@@ -1,6 +1,30 @@
 {
   "version": 1,
   "files": {
+    "arenas/babylon_arena/art/agate.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/agate.png",
+      "version": 1,
+      "size": 2176410,
+      "sha256": "e1e55f6f6645f9d3aa26745c6095f72c145862e2ca5042de2bf346938f4af26f"
+    },
+    "arenas/babylon_arena/art/guardians.webp": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/guardians.webp",
+      "version": 1,
+      "size": 3674288,
+      "sha256": "bea0cbc4090c2b7da89cbcef59a225967bb6ea779cb406dec4c0d0d997a91548"
+    },
+    "arenas/babylon_arena/art/palace.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/palace.png",
+      "version": 1,
+      "size": 2371209,
+      "sha256": "4b1a4fca2cdff68bc7167b206f67834ba3756f12fd3887cd115cf1163149be25"
+    },
+    "arenas/babylon_arena/art/wave.webp": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/wave.webp",
+      "version": 1,
+      "size": 551236,
+      "sha256": "7ece4f30f417934c5d232a48259fe6bdb7bc400ebde2aec019b710ad54d0c4da"
+    },
     "arenas/train_arena/aurora/valley.png": {
       "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/valley.png",
       "version": 1,
