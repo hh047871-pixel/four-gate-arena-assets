@@ -25,12 +25,6 @@
       "size": 3518125,
       "sha256": "c7505d3cb9a46c1a37f6b18de8f5ebf0675b1367ef6e1ce539af0cc42a8b4b42"
     },
-    "previews/wave.png": {
-      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/previews/wave.png",
-      "version": 1,
-      "size": 1918627,
-      "sha256": "574b7275c5bfa899ad904b221de69d5c6bf13781c95c7c07526e576947d7f7ef"
-    },
     "arenas/wave/wave_meadow.png": {
       "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/wave_meadow.png",
       "version": 1,
