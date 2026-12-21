@@ -1,6 +1,228 @@
 {
   "version": 1,
   "files": {
+    "arenas/thunder_arena/art/azure.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/azure.png",
+      "version": 1,
+      "size": 1996871,
+      "sha256": "08aa8cee7ed3d3290cf8933f66b4b5f068bf4e4a424cc3b28fe80cf315490399"
+    },
+    "arenas/thunder_arena/art/city.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/city.png",
+      "version": 1,
+      "size": 2551990,
+      "sha256": "a3d50c3fe6b45bf2f5211c9f38ac3e32ac6d193caf34ba0e028e41896513867c"
+    },
+    "arenas/titans_arena/art/fauna.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/fauna.png",
+      "version": 1,
+      "size": 2605723,
+      "sha256": "2a863c7a8a8b3a9791f5787aac98abb4094c7e2b0bc07a2257aaacda2d1f859e"
+    },
+    "arenas/titans_arena/art/valley.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/titans_valley.png",
+      "version": 1,
+      "size": 3518125,
+      "sha256": "c7505d3cb9a46c1a37f6b18de8f5ebf0675b1367ef6e1ce539af0cc42a8b4b42"
+    },
+    "previews/wave.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/previews/wave.png",
+      "version": 1,
+      "size": 1918627,
+      "sha256": "574b7275c5bfa899ad904b221de69d5c6bf13781c95c7c07526e576947d7f7ef"
+    },
+    "arenas/wave/wave_meadow.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/wave_meadow.png",
+      "version": 1,
+      "size": 3059370,
+      "sha256": "2d44edca1dd83f8dd51eb4f2e162e7964ac9209f8d3f21485de9853fe8db9e41"
+    },
+    "scenes/meadow_sounds.zip": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/scenes/meadow_sounds.zip",
+      "version": 1,
+      "size": 838580,
+      "sha256": "01269dd34104f8a1e5d7893d60851017cb83fa1ac531dabde72f526034796d38"
+    },
+    "scenes/meadow_horses.zip": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/scenes/meadow_horses.zip",
+      "version": 1,
+      "size": 2001453,
+      "sha256": "73b29dd820b76560779f6f0d2f493dfa2795870c178ecf58f2dc1a88b5c6e872"
+    },
+    "arenas/stone/canyon3d/stone_canyon.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/stone_canyon.png",
+      "version": 1,
+      "size": 3642310,
+      "sha256": "30d1731736f354702b6c1a5d7892d2c6eb309cd16d86d47ff25748efea850cb8"
+    },
+    "scenes/garden_environment.zip": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/scenes/garden_environment.zip",
+      "version": 1,
+      "size": 4973232,
+      "sha256": "7a9e4b722ef9105a53252b0303275495cea7507a333377009c7b1e3efb93fc47"
+    },
+    "arenas/serpent_arena/art/king.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/king.png",
+      "version": 1,
+      "size": 2134050,
+      "sha256": "79a1b7a07525cf8fa2b03a4269dbf8d6aba5a88c160acce6472b78392e445cf7"
+    },
+    "arenas/serpent_arena/art/seal.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/seal.png",
+      "version": 1,
+      "size": 2618001,
+      "sha256": "229117ab8f702bf83ac8919b3ed083b12438a06fa99ac26302d60362746cd69a"
+    },
+    "arenas/serpent_arena/art/temple.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/temple.png",
+      "version": 1,
+      "size": 3235782,
+      "sha256": "17fabe39af25992d6df934aa269eb3b385fad7db1a8adc0a6c80f08eddccbf87"
+    },
+    "arenas/puppet_arena/art/royal.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/royal.png",
+      "version": 1,
+      "size": 2974874,
+      "sha256": "a4562b824d58b677857d14f8429de365faf77f2fb7144d39f1e37d4050c15061"
+    },
+    "arenas/puppet_arena/art/theatre.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/theatre.png",
+      "version": 1,
+      "size": 2400535,
+      "sha256": "024a84eaa01b3c2a3a675b6e87f61498c366b715485025d76bb46328126e4c7a"
+    },
+    "arenas/orbits_fx/surfaces.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/orbits_surfaces.png",
+      "version": 1,
+      "size": 2149870,
+      "sha256": "2a2bda881d389ecfe06256348ae856e052aa815b286122cd834bf1484ed4fe64"
+    },
+    "arenas/legends_fx/surfaces.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/legends_surfaces.png",
+      "version": 1,
+      "size": 2772336,
+      "sha256": "b18347d11a396edbb2c7bd505c3562945b54ce3876ba482f52cd28bc3f9b060e"
+    },
+    "arenas/peacock_arena/art/palace_night.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/palace_night.png",
+      "version": 1,
+      "size": 3337071,
+      "sha256": "b32167d72b9e1ba863a927aa2b72f2fbb6d5990a3f232f8f2a8ced1d76d9d409"
+    },
+    "arenas/peacock_arena/art/plumes.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/plumes.png",
+      "version": 1,
+      "size": 2842037,
+      "sha256": "bc171745444bbb7f5d516ab246866ecfc1e502bc1458c8a02a40cb4edcb0f780"
+    },
+    "arenas/moonfox_arena/art/kitsune.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/kitsune.png",
+      "version": 1,
+      "size": 2388114,
+      "sha256": "e9bd9a40bd0747aeb12e68ef5306c0c17ca1a7951a9138f6cc77233ffd77dbb0"
+    },
+    "arenas/moonfox_arena/art/shrine.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/shrine.png",
+      "version": 1,
+      "size": 2909089,
+      "sha256": "2ce20fb8f955b6141853f3ab69093e5af3fcf2da35effa0fab06a0cd8bccc47f"
+    },
+    "arenas/kraken_arena/leviathan.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/leviathan.png",
+      "version": 1,
+      "size": 2022981,
+      "sha256": "d66f0526a70733244bbe1a084109553972a5b3a3fc487f5f4a94ed0bee7e1405"
+    },
+    "arenas/kraken_arena/moonrise.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/moonrise.png",
+      "version": 1,
+      "size": 3052218,
+      "sha256": "b045e83549d356c3b01e49ea2da17ec3d9c3a6a80a15276323d513c03ff2d977"
+    },
+    "arenas/honey_arena/art/apiary.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/apiary.png",
+      "version": 1,
+      "size": 3165965,
+      "sha256": "3843211ec6e47f463d7d8a2f401b860ac0f202037461bc0d4627b2b214396b5c"
+    },
+    "arenas/honey_arena/art/swarm.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/swarm.png",
+      "version": 1,
+      "size": 1211121,
+      "sha256": "ab00bc675dd12ac6a1d21b585aab78d4948531871b107dae6da397773136079e"
+    },
+    "arenas/galaxy_arena/art/orbit.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/orbit.png",
+      "version": 1,
+      "size": 2498106,
+      "sha256": "726bf8c6acd24e6737f29402c759e6a391bdc8d02a1850a82cc1b7145534b63f"
+    },
+    "arenas/galaxy_arena/art/survey.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/survey.png",
+      "version": 1,
+      "size": 2081312,
+      "sha256": "407687260480428b14c134451ab244428744bccf753c6a04be613ec534a67175"
+    },
+    "arenas/fire_arena/caldera/cinders.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/cinders.png",
+      "version": 1,
+      "size": 573287,
+      "sha256": "77a9b08d06857f6557ceb683c5fce464ac217143118a4dc581feee4ed080ec87"
+    },
+    "arenas/fire_arena/caldera/fortress.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/fortress.png",
+      "version": 1,
+      "size": 2562244,
+      "sha256": "5c82a37bb63f4ceddf12d706662bf1ac10df3d10e0fa7fa3ad7c75cb96195ac2"
+    },
+    "arenas/fire_arena/caldera/twins.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/twins.png",
+      "version": 1,
+      "size": 2334410,
+      "sha256": "e0f6c0d1d1299d14184d3c6319ca93b876588f5f501d3f4db073cbd17f791096"
+    },
+    "arenas/chime_arena/art/dial.webp": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/dial.webp",
+      "version": 1,
+      "size": 698882,
+      "sha256": "6ab09993bc1875a061f241f10713dac21afa08281eae111980a1254ea4812657"
+    },
+    "arenas/chime_arena/art/horology.webp": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/horology.webp",
+      "version": 1,
+      "size": 2333866,
+      "sha256": "3467caaa09865971f8550667cef881b08f41753360b0a6c4c8634bc4706bc422"
+    },
+    "arenas/chime_arena/art/owl.webp": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/owl.webp",
+      "version": 1,
+      "size": 169138,
+      "sha256": "4eadeb768a508baef0fd2adfdd3f0efeb338eaa9bf24f093dff989059240c313"
+    },
+    "arenas/candy_arena/art/chocolatier.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/chocolatier.png",
+      "version": 1,
+      "size": 2204324,
+      "sha256": "5bd1a27e82210382e4f4df107051d229d11ac598c3dba87c9ce3bf04ec3bac8c"
+    },
+    "arenas/candy_arena/art/manufacture.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/manufacture.png",
+      "version": 1,
+      "size": 2804858,
+      "sha256": "349414e432f4471a23509ebd0ec48fd0f0a1532bfd6ca2e09088a36a7ab41b9b"
+    },
+    "arenas/baghdad_arena/art/djinn.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/djinn.png",
+      "version": 1,
+      "size": 2304900,
+      "sha256": "8ce7fc6e3efc9a4c69590ad810cb61cbb203ea80845a627db9778da79ee48268"
+    },
+    "arenas/baghdad_arena/art/tigris.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/tigris.png",
+      "version": 1,
+      "size": 2925224,
+      "sha256": "0d35f320ecedc5085f14f2fc7497fcea21ae6df103f033b63f1f36568ee415ae"
+    },
     "arenas/babylon_arena/art/agate.png": {
       "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/agate.png",
       "version": 1,
@@ -30,12 +252,12 @@
       "version": 1,
       "size": 3501292,
       "sha256": "3c680b2fd3c7ca2967d53bf37de90c3103fa66ecddc267938d73ae13a918617c"
-      },
+    },
     "arenas/train_arena/aurora_v2/flywheel.png": {
       "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/flywheel.png",
       "version": 1,
       "size": 2254724,
       "sha256": "c404a457524419a99f98019b5cc4387eec9b072129f6c84d3c597bc4125c6b5f"
-      }
+    }
   }
 }
