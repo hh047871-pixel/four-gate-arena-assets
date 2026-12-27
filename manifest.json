@@ -252,6 +252,71 @@
       "version": 1,
       "size": 2254724,
       "sha256": "c404a457524419a99f98019b5cc4387eec9b072129f6c84d3c597bc4125c6b5f"
+    },
+    "scenes/stone_wildlife.zip": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/scenes/stone_wildlife.zip",
+      "size": 389165,
+      "sha256": "524186fa4b0df7334f83f497dc386f4b82ddebeb51e85d1cbf5e849d199d1ac7"
+    },
+    "scenes/stone_falcon.zip": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/scenes/stone_falcon.zip",
+      "size": 533382,
+      "sha256": "4bdfb49bf46e24d879f06f081eddcaa608d03e765b0c3a5430000b38380167ac"
+    },
+    "sounds/wizard_spin_loop.wav": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/sounds/wizard_spin_loop.wav",
+      "size": 1058444,
+      "sha256": "5709b918377a55a48be42f1383a8e3f8d87a0c8173e31ee52ed55b9b70f60fd0"
+    },
+    "shared/cannon_smoke_v1.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/shared/cannon_smoke_v1.png",
+      "size": 1060716,
+      "sha256": "427d3e20df61d2b21b481c73eb7f4715688a9b659ac58f33d874440fa64715f2"
+    },
+    "shared/company_logo.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/shared/company_logo.png",
+      "size": 1159991,
+      "sha256": "6ae8865c00d641e1ad90c13c3d7d77503d5125be27a7a5327f48b4ac2bfda0a1"
+    },
+    "shared/game_icon.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/shared/game_icon.png",
+      "size": 2011633,
+      "sha256": "fe6b4216edeaa818cb6b5d58d0b78d3ff7291de4b25e9f739a721a4eed73c182"
+    },
+    "shared/google_icon.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/shared/google_icon.png",
+      "size": 33661,
+      "sha256": "d1ce9c2af0b10a7333abc99bc706f9a6a199e5b65bf3e3009624f076b8638e6a"
+    },
+    "shared/login_background.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/shared/login_background.png",
+      "size": 2323406,
+      "sha256": "78874caa0db47b8bc7d316e31fcd2f65c107ed58ed431f4e25ddf8feeefc3dbf"
+    },
+    "shared/results_arena.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/shared/results_arena.png",
+      "size": 1788731,
+      "sha256": "b3bdd08a6298f90bcad013972d4505f83837769fee325609d978592b327241fd"
+    },
+    "shared/results_frame.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/shared/results_frame.png",
+      "size": 2182361,
+      "sha256": "0ff05b1cb3335487ecd4564bcb4ff9e1fe9a4550d8203125722e8b27349674c4"
+    },
+    "ui/arena_skin/arena_button.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/ui/arena_skin/arena_button.png",
+      "size": 1630498,
+      "sha256": "969fd54c40cf9d62559dd8e615cb6b7a7c87ab390a80069bbe0d50675cb230e7"
+    },
+    "ui/arena_skin/arena_card.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/ui/arena_skin/arena_card.png",
+      "size": 1768165,
+      "sha256": "a50074d6d415a5aa7fe21c92dd8830a1c300857521f38bff74f53324e507c07d"
+    },
+    "ui/arena_skin/arena_card_metal.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/ui/arena_skin/arena_card_metal.png",
+      "size": 1478867,
+      "sha256": "23daa324eabca9be5c4ec390e88a9850cc931d488498a950a81bd00f6775687d"
     }
   }
 }
