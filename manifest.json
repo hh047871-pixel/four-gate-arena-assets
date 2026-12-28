@@ -1,6 +1,126 @@
 {
   "version": 1,
   "files": {
+    "arenas/monkey_kingdom/art/royal.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/monkey_kingdom_royal.png",
+      "version": 1,
+      "size": 2872363,
+      "sha256": "60b5bbe7db5673230d115e06fe76607f0936ae1273fec64513a3eebf6ee64db4"
+    },
+    "arenas/monkey_kingdom/art/deck.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/monkey_kingdom_deck.png",
+      "version": 1,
+      "size": 2075300,
+      "sha256": "a55c5f9507d5be7227b63555b20e86637266fde7331f7d7f80d1531dc72f13df"
+    },
+    "arenas/monkey_kingdom/art/acrobats.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/monkey_kingdom_acrobats.png",
+      "version": 1,
+      "size": 2033296,
+      "sha256": "96214b933d5c69cda2883857dd6ab1fd5add883cf32bf5f8408de9d416f2d215"
+    },
+    "arenas/monkey_kingdom/art/valley.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/monkey_kingdom_valley.png",
+      "version": 1,
+      "size": 3035485,
+      "sha256": "88360d44080202346dfc79597e081e5d6aa42e0d2ab664f0c321c9cb5457d333"
+    },
+    "arenas/rabbit_kingdom/art/bunnies.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/rabbit_kingdom_bunnies.png",
+      "version": 1,
+      "size": 1856228,
+      "sha256": "3b875ba62cdae5f8f695faf0f0cf8cd544538a00e225b1140ef2f42718b660e4"
+    },
+    "arenas/rabbit_kingdom/art/deck.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/rabbit_kingdom_deck.png",
+      "version": 1,
+      "size": 2563600,
+      "sha256": "904afcd5e8de52264776b345705f94d2fb5ec183405e674606a7ee5197392c88"
+    },
+    "arenas/rabbit_kingdom/art/orchard.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/rabbit_kingdom_orchard.png",
+      "version": 1,
+      "size": 3666720,
+      "sha256": "536d214b25c0bc651f7106addf7a51205850dd0ccb700394244ac2db4bddd4bd"
+    },
+    "arenas/rabbit_kingdom/art/slinger.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/rabbit_kingdom_slinger.png",
+      "version": 1,
+      "size": 1988477,
+      "sha256": "bb8e9245f7b25268dc55df7358c894103dd0d69677f1d67426d80df2899c0006"
+    },
+    "arenas/mirage_oasis/art/caravan.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/mirage_oasis_caravan.png",
+      "version": 1,
+      "size": 1336476,
+      "sha256": "5b6bc52c72312996530a70b308c0766f31d133fae877cf66085274f0d4bb95d0"
+    },
+    "arenas/mirage_oasis/art/deck.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/mirage_oasis_deck.png",
+      "version": 1,
+      "size": 2809756,
+      "sha256": "372067b2a403a46a6879da48588f7cee0f045edcdb4dcd0c5caa40f373099068"
+    },
+    "arenas/mirage_oasis/art/desert.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/mirage_oasis_desert.png",
+      "version": 1,
+      "size": 2986210,
+      "sha256": "1b1b1221269b875fc9c6e70617436fb835a7dc201a24e0eb731fabef96a08e84"
+    },
+    "arenas/mirage_oasis/art/stepwild.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/mirage_oasis_stepwild.png",
+      "version": 1,
+      "size": 1033499,
+      "sha256": "87cf856b02dbca85ccb19363e2a6195f1acf4853f7f01d91b240871ab4d074d9"
+    },
+    "arenas/mirage_oasis/art/turn.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/mirage_oasis_turn.png",
+      "version": 1,
+      "size": 1515051,
+      "sha256": "24322449f08d8a9918f168294993c2396946a0f041eafcbcb01b837291f642a7"
+    },
+    "arenas/mirage_oasis/art/wild.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/mirage_oasis_wild.png",
+      "version": 1,
+      "size": 1036017,
+      "sha256": "9c0bc52784140f22e79a303328e5e72745405db983630b7328670a4eca48b3cb"
+    },
+    "arenas/marsh_magic/art/angler.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/marsh_magic_angler.png",
+      "version": 1,
+      "size": 1820475,
+      "sha256": "ba297c9a27526fb627f52cac4d199d12e94364a0dac9befb3b55c3f54d73b6c5"
+    },
+    "arenas/marsh_magic/art/fauna.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/marsh_magic_fauna.png",
+      "version": 1,
+      "size": 1016391,
+      "sha256": "3698e6edc3c2e324817461bf6b3ddca167fbd1de7214871bd5b33518a6742d39"
+    },
+    "arenas/marsh_magic/art/pull.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/marsh_magic_pull.png",
+      "version": 1,
+      "size": 1698859,
+      "sha256": "c4f6aa5bcab7d87d9875af7aea7c5703331d1121177f6428c2d656d3a99f138d"
+    },
+    "arenas/marsh_magic/art/rowing.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/marsh_magic_rowing.png",
+      "version": 1,
+      "size": 1669279,
+      "sha256": "b13c0700003aa148fd980421e899527e693bd86a53703a5de097d65a566008c8"
+    },
+    "arenas/marsh_magic/art/sunrise.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/marsh_magic_sunrise.png",
+      "version": 1,
+      "size": 2580294,
+      "sha256": "14d1d563fe12f84f9767beff4ba89fca92d9b81cfdc476f680002b9982ed766b"
+    },
+    "arenas/color_lab/art/alchemy.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/color_lab_alchemy.png",
+      "version": 1,
+      "size": 2358024,
+      "sha256": "643a4f58144715376124ff44eaa0d70f9a8a32626c4cff50912855eee0bc02a3"
+    },
     "arenas/thunder_arena/art/azure.png": {
       "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/azure.png",
       "version": 1,
