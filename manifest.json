@@ -1,6 +1,66 @@
 {
   "version": 1,
   "files": {
+    "arenas/fga26_local/art/royal_hall.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/chess_kingdom_royal_hall.png",
+      "version": 1,
+      "size": 2819885,
+      "sha256": "787b116a60846d1608614a9bab6602c75bc9a4e9c7281f37713216344fdb32d7"
+    },
+    "arenas/fga26_local/art/royal_marble.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/chess_kingdom_royal_marble.png",
+      "version": 1,
+      "size": 2744735,
+      "sha256": "5b1b62b0eccac11735ee2d979164665161762a4be9365adc8d23dcaa536a8fa8"
+    },
+    "arenas/fga26_local/royal26/royal_six.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/chess_kingdom_royal_six.png",
+      "version": 1,
+      "size": 2033498,
+      "sha256": "1b886fea822e5d5810b853ead95ddb876725550b5303ef57b27fe036aae7a0f2"
+    },
+    "arenas/fga26_local/art/court_cast.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/fga26_30_court_cast.png",
+      "version": 1,
+      "size": 1514712,
+      "sha256": "6863fdfe774c1d0774992f5ac054d85c138d1a2d7a4fbd5fb7d5f1f37b7d33e7"
+    },
+    "arenas/fga26_local/art/four_inlays.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/fga26_30_four_inlays.png",
+      "version": 1,
+      "size": 3037996,
+      "sha256": "05d88c1d1e457a362636138f77271b235564c8ee4cd2852983ddb0d76fc58b1e"
+    },
+    "arenas/fga26_local/art/moonlit_manor.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/ghost_palace_moonlit_manor.png",
+      "version": 1,
+      "size": 2598528,
+      "sha256": "4b64cf6b942481bbf585cf521b3b6a52f448c9919453110a52252dd6e2cf0e1d"
+    },
+    "arenas/fga26_local/art/mountain_forge.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/giant_forge_mountain_forge.png",
+      "version": 1,
+      "size": 2930099,
+      "sha256": "1ca22953ee84569d278c8536c529d89fefd3d8e8d08141da18732cacbe1c3e16"
+    },
+    "arenas/fga26_local/art/smith_actions.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/giant_forge_smith_actions.png",
+      "version": 1,
+      "size": 1852289,
+      "sha256": "466b33a56b7dbf9c8888a4336f8477de62a34ce1e3152461cc64211637818934"
+    },
+    "arenas/fga26_local/art/corsair_bay.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/pirate_bay_corsair_bay.png",
+      "version": 1,
+      "size": 3279217,
+      "sha256": "da7f6de5773fda0c702df8a5b28396859f3020dc348aa360c37f65149e26b631"
+    },
+    "arenas/fga26_local/art/amethyst_hollow.png": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/spider_lair_amethyst_hollow.png",
+      "version": 1,
+      "size": 2930224,
+      "sha256": "e5980f4a275ec3aad7e7bb25773539db935aab3ef1387914a232badfab68b4d8"
+    },
     "arenas/monkey_kingdom/art/royal.png": {
       "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/monkey_kingdom_royal.png",
       "version": 1,
