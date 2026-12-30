@@ -1,6 +1,50 @@
 {
   "version": 1,
   "files": {
+    "arenas/fga31_local/art/cascades.png": {
+      "size": 3621680,
+      "sha256": "927a03f023ea07ed580716587de61d66633c11505690372974f6ed07d0bb63b0"
+    },
+    "arenas/fga31_local/art/crumbs.png": {
+      "size": 2948626,
+      "sha256": "c59df764c9d316733ccfbc89055fbca229a9f19fd6c0a8280f3d61d67d7feb0e"
+    },
+    "arenas/fga31_local/art/herd.png": {
+      "size": 1945721,
+      "sha256": "733a2e4d02c895db698e7114e58cfea95757234b9de73ed2963963fa3cd7c302"
+    },
+    "arenas/fga31_local/art/inlays.png": {
+      "size": 3059160,
+      "sha256": "8150e83d910bea5a9e2ec75641bdf86811ae2d7e511945c8a533a324b6810408"
+    },
+    "arenas/fga31_local/art/nile.png": {
+      "size": 2840272,
+      "sha256": "ed639e239c073b9bb8ebf304c00731164dbc08e303671f7cf2d1a967810abe3b"
+    },
+    "arenas/fga31_local/art/pantry.png": {
+      "size": 2426876,
+      "sha256": "d6c57b0b39d2df436349195007535d69bb749f4ac60cfd5d7acd2aa65190b0e9"
+    },
+    "arenas/fga31_local/art/paws.png": {
+      "size": 2853643,
+      "sha256": "51c0e35c21328e4db2448a442df0bd8594fae8a0c4619faf832672431bee63a6"
+    },
+    "arenas/fga31_local/art/relics.png": {
+      "size": 1743587,
+      "sha256": "affc691cd06ece4b14cc54391e6c240320a4b68dc096131ab14eb09883ac85ed"
+    },
+    "arenas/fga31_local/art/riverlife.png": {
+      "size": 2325380,
+      "sha256": "b06e867b3b2ad8514317f33e6b60a66fa104c14fbbb945c922e6a218b06b2613"
+    },
+    "arenas/fga31_local/art/savanna.png": {
+      "size": 2902295,
+      "sha256": "c5c6c9b5a7f5a6f930748b542593862beffe77bb4ec5361c41fefdae77712534"
+    },
+    "arenas/fga31_local/art/sunroom.png": {
+      "size": 2534531,
+      "sha256": "e7c93b6458bc715f4e848b664c1d56c02ec77dda541a86117da7c30f0c9bb3f5"
+    },
     "arenas/fga26_local/art/royal_hall.png": {
       "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/photos/chess_kingdom_royal_hall.png",
       "version": 1,
