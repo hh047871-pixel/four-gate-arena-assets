@@ -1,6 +1,62 @@
 {
   "version": 1,
   "files": {
+    "arenas/fga36_local/art/atoll.png": {
+      "size": 3010870,
+      "sha256": "e56f361f0aec9f47b188fdf0d988acd1a45d10e77be893271a3a8d713b4fc18b"
+    },
+    "arenas/fga36_local/art/bears.png": {
+      "size": 2165059,
+      "sha256": "152385ac7df63840a73433541eddc36abd02917344cc584d725a714386e63660"
+    },
+    "arenas/fga36_local/art/canopy.png": {
+      "size": 3035483,
+      "sha256": "2b81e12bdfe44579b6e026c7243539eb1e093548ed6e6994ca291fa6e2606328"
+    },
+    "arenas/fga36_local/art/colony.png": {
+      "size": 1835465,
+      "sha256": "6965540dd3e484dc69cb425ca0f01255688a210f3ecd3061f9a30ecfd1125a71"
+    },
+    "arenas/fga36_local/art/facets.png": {
+      "size": 2847619,
+      "sha256": "6636b9880cb44b721951ae7c382d6b91fe846e4b0634391b40d12b6f7493b7e7"
+    },
+    "arenas/fga36_local/art/ferryman.png": {
+      "size": 1919481,
+      "sha256": "b16c9c1749c7c476e9f6f61cf501bf49ec246fa6850535e82b0f2fd8d1749b9d"
+    },
+    "arenas/fga36_local/art/final.png": {
+      "size": 3519528,
+      "sha256": "fb486e91745cd9d6bfeab0e07317e516e6cc9159a072b72e4f57a29e7bd0b7f3"
+    },
+    "arenas/fga36_local/art/grove.png": {
+      "size": 3741321,
+      "sha256": "e17f1811da5bb496427a0ec53ba401a52815b2d3ecc9fbdb7bba80571eaeab2a"
+    },
+    "arenas/fga36_local/art/karst.png": {
+      "size": 2688635,
+      "sha256": "d3747bea9ef9ff3fa55512fac28398b793a9cbb72e16940db89941c65e885dd5"
+    },
+    "arenas/fga36_local/art/lagoon.png": {
+      "size": 2141449,
+      "sha256": "751ea97d0d2c9281820b7672977ea8fd1521808324acc565bfcdc68d0e442689"
+    },
+    "arenas/fga36_local/art/oarsman.png": {
+      "size": 1802628,
+      "sha256": "3b87a0e64eb8247de5ed8a0eb37460a3ec9f4b4288dd9c3fc8a310582aef4578"
+    },
+    "arenas/fga36_local/art/rays.png": {
+      "size": 1104113,
+      "sha256": "f8f3380ccbe515f34cd94fbf28398911305f94c2f1c9af22d9359dcb26b9cf86"
+    },
+    "arenas/fga36_local/art/touchline.png": {
+      "size": 1948978,
+      "sha256": "4373d5d458e6db854f356d0c9308ad618dc78af55f4208ebc7936087f75a5a78"
+    },
+    "arenas/fga36_local/art/tumble.png": {
+      "size": 2380708,
+      "sha256": "9d0f53842a7fb028afe6ba464160f5f458a4c3fea4d85edb408053be2c1cb345"
+    },
     "arenas/fga31_local/art/cascades.png": {
       "size": 3621680,
       "sha256": "927a03f023ea07ed580716587de61d66633c11505690372974f6ed07d0bb63b0"
