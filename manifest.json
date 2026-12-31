@@ -1,6 +1,94 @@
 {
   "version": 1,
   "files": {
+    "arenas/fga41_local/art/cove.png": {
+      "size": 3665444,
+      "sha256": "3144a8c22308c8e753cb4722825691b9ce4e5121d77178f4c0306ea53fce15d7"
+    },
+    "arenas/fga41_local/art/flock.png": {
+      "size": 2199555,
+      "sha256": "6f1c1372208ae293015fcfc0e0a9a34c823c378da0e3482780d34f68805818c9"
+    },
+    "arenas/fga41_local/art/hazels.png": {
+      "size": 2432812,
+      "sha256": "9f8922a4843ffbb1f55932139f2dc36bda687fed00ee591b1fc41dea3dacad1c"
+    },
+    "arenas/fga41_local/art/hounds.png": {
+      "size": 2663937,
+      "sha256": "592e960da80a19e9734882138d57d725ab47fd77e9968564f4c2631c6151b210"
+    },
+    "arenas/fga41_local/art/kennel.png": {
+      "size": 2550875,
+      "sha256": "f74015dc30a0e813ca4c4a490a47d79ef19cdb11c09ef145f03c1db3f9a8a538"
+    },
+    "arenas/fga41_local/art/lawn.png": {
+      "size": 3489695,
+      "sha256": "4dd78c1328acf608749926763cf5b2337c09950e53463d98b6d7f913c6f12202"
+    },
+    "arenas/fga41_local/art/leapers.png": {
+      "size": 1937749,
+      "sha256": "d097228d12f0c0fc2306ffc07ac35eb98a35e488e26688a71c67d5b832032978"
+    },
+    "arenas/fga41_local/art/oakwood.png": {
+      "size": 3812351,
+      "sha256": "355ee0777eb2e20dedc79e64d9b4f7ae79f7fb99a7060b9919e251e37b649ab2"
+    },
+    "arenas/fga41_local/art/orchids.png": {
+      "size": 3334431,
+      "sha256": "26665e13d70a70756dab7f22832c25bcf1ca4632602faa306603ed5f23127999"
+    },
+    "arenas/fga41_local/art/prisms.png": {
+      "size": 2752148,
+      "sha256": "8b58cebf140da8915675cf6057ef1b192220d366012d67c1c5132e0950c76720"
+    },
+    "arenas/fga41_local/art/romp.png": {
+      "size": 2477714,
+      "sha256": "df11fb6d8cfec7b20923d19a4b80e1d7b378ad1e96a4b8605c700e5e093ed7fd"
+    },
+    "arenas/fga41_local/art/russets.png": {
+      "size": 2770059,
+      "sha256": "56ad5f183ad54525f28e476a45e10efd4718834c8c4ae75bcb6ffe2b3f4efc22"
+    },
+    "arenas/fga41_local/art/scamper.png": {
+      "size": 2115952,
+      "sha256": "b75a0bfc76e5bfbbda350ac82acc5c98c30ddbaf2c389d0e9c62dfa80bd2bfa0"
+    },
+    "arenas/fga41_local/art/strata.png": {
+      "size": 2871295,
+      "sha256": "25fa12d82d177d661cfaf967c11ea1a7235c45aabd6c5ac64fc967b484ac8a19"
+    },
+    "arenas/fga41_local/art/tidal.png": {
+      "size": 2324615,
+      "sha256": "2f7cf03a05b190bcad22fd2826d93aace75dd49f44328712b94bf53cdb0a8ed7"
+    },
+    "arenas/fga43_local/art/burrows.png": {
+      "size": 3231046,
+      "sha256": "c8595beb6539d0098a6d90e6150b459cb1c3686c7b2e71e5d513086893ce81ed"
+    },
+    "arenas/fga43_local/art/kalahari.png": {
+      "size": 3883254,
+      "sha256": "022f5e1df92616dd8f46f541e9f213215db013895284ba379b076c68107f1e0a"
+    },
+    "arenas/fga43_local/art/scarab.png": {
+      "size": 2440074,
+      "sha256": "2003bf7bd87bba2ed515bf7ddc98de45e8b689673cb81bfdae8a450e96f810c1"
+    },
+    "arenas/fga43_local/art/scouts.png": {
+      "size": 2232490,
+      "sha256": "40ea4f5353044a7ccc95a4b8d6a02b1dd21adbf813b7985d912519e3c1ff1dce"
+    },
+    "arenas/fga43_local/art/talons.png": {
+      "size": 2351322,
+      "sha256": "a1defad75a2fe2f5ff26d4e6abd31a633a841cc13a6d451ae51579d4ca2e25c4"
+    },
+    "arenas/fga43_local/art/watchparts.png": {
+      "size": 2490255,
+      "sha256": "a2e52273866503a7d1592810c1b47aab9cb9b4e12e8fdc6f73e202eed31f1f8e"
+    },
+    "arenas/fga43_local/art/wriggles.png": {
+      "size": 2486315,
+      "sha256": "0f3515a5a3d56c3a7dd878a4dd1b287dd5d5a39d901b6a096d67f484f14fafa6"
+    },
     "arenas/fga36_local/art/atoll.png": {
       "size": 3010870,
       "sha256": "e56f361f0aec9f47b188fdf0d988acd1a45d10e77be893271a3a8d713b4fc18b"
