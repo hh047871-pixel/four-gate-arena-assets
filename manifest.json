@@ -1,6 +1,62 @@
 {
   "version": 1,
   "files": {
+    "arenas/fga46_local/art/b51_valley.png": {
+      "size": 3177467,
+      "sha256": "b718c4ebf2700961e31261d22e73ea2871b5746a61db87f3065d8319651b6208"
+    },
+    "arenas/fga46_local/art/b51_wings.png": {
+      "size": 1875197,
+      "sha256": "c6ee7d0720e0e4a9d7c662c37f0a578741271926c868674eba8778625f9eefb2"
+    },
+    "arenas/fga46_local/art/c46_bathers.png": {
+      "size": 2819814,
+      "sha256": "ad6f722fbfc044654eba88205eb86a3e53aa74153b5bfb518adc4756a8cb564d"
+    },
+    "arenas/fga46_local/art/c46_onsen.png": {
+      "size": 2760836,
+      "sha256": "23c256c3333f28b2c9d1c0e23c0e6b55dd6e73c13cd0c74c80120830fd7e8f72"
+    },
+    "arenas/fga46_local/art/i50_herd.png": {
+      "size": 1611708,
+      "sha256": "f8c678b035058cc89fab3ea6ce8385012062e3bcfbc6251ae9822ee304b89f49"
+    },
+    "arenas/fga46_local/art/i50_peaks.png": {
+      "size": 3565572,
+      "sha256": "a353e80f44006f61e99bff249b70df1f2b7283722853e9d8f0dca73769f6f8df"
+    },
+    "arenas/fga46_local/art/r49_bandits.png": {
+      "size": 3133152,
+      "sha256": "d40ece82227ebcf2a9b8de82363d730f5ec12cfe5f4436838c25d9c048d68f2c"
+    },
+    "arenas/fga46_local/art/r49_orchard.png": {
+      "size": 3600707,
+      "sha256": "b2e533e42ff230b065e7acec1ea106e43ff6c753eeb254fc950ffb7890414c12"
+    },
+    "arenas/fga46_local/art/s48_conch.png": {
+      "size": 2518819,
+      "sha256": "65905912d8ee3ffc4e09e31d56878a660cca5e087fcf1bf38df4fa0173dd4634"
+    },
+    "arenas/fga46_local/art/s48_shore.png": {
+      "size": 3016412,
+      "sha256": "c4940b733d5a46d401d4c3d8f273c33c630957668955ff2d6c65a3aea97e87a0"
+    },
+    "arenas/fga46_local/art/six_insets.png": {
+      "size": 3481051,
+      "sha256": "d265933d4a62679a5232a178dfe7b55f8f711d869d48c5696dca96d5d1f7b0a8"
+    },
+    "arenas/fga46_local/art/six_stones.png": {
+      "size": 2886999,
+      "sha256": "26a8adee6045b53212ea807b601f5b3f1c6a9aa0cfce1433d859f5a7d4f69b02"
+    },
+    "arenas/fga46_local/art/w47_canopy.png": {
+      "size": 3351641,
+      "sha256": "d56fd2e58fcd0179fcdd3a5322951118b915bd94279a7ebb310b04cbb9986651"
+    },
+    "arenas/fga46_local/art/w47_colony.png": {
+      "size": 2525318,
+      "sha256": "e1c51198ffc312b9894664cd65917466bf6ca381bc8ec369de96bc03e58cce20"
+    },
     "arenas/fga41_local/art/cove.png": {
       "size": 3665444,
       "sha256": "3144a8c22308c8e753cb4722825691b9ce4e5121d77178f4c0306ea53fce15d7"
