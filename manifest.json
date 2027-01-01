@@ -1,6 +1,37 @@
 {
   "version": 1,
   "files": {
+    "Characters/shared.zip": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/Characters/shared.zip",
+      "version": 1,
+      "size": 382220,
+      "sha256": "49ce5eeb3bf432003e2bb371a7ea49ce5f4f00e6fbebef173186c0e61e520978"
+    },
+    "Characters/filfil.zip": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/Characters/filfil.zip",
+      "version": 1,
+      "size": 608546,
+      "sha256": "0cea407acee82c33f85f932273736c4c2a90f0e57433090d589457dd511b41da"
+    },
+    "Characters/sakhr.zip": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/Characters/sakhr.zip",
+      "version": 1,
+      "size": 567956,
+      "sha256": "2ae111de2133e0cedc01f4fa680f75fe13dc3b7f5ce44b0ba0c65c57aa0bc372"
+    },
+    "Characters/sharara.zip": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/Characters/sharara.zip",
+      "version": 1,
+      "size": 654336,
+      "sha256": "7e4800acd90515fa46d245a042cd916ff5f56f8e495ae18a0b5dcf331eaff271"
+    },
+    "Characters/zibaq.zip": {
+      "url": "https://raw.githubusercontent.com/hh047871-pixel/four-gate-arena-assets/main/Characters/zibaq.zip",
+      "version": 1,
+      "size": 665415,
+      "sha256": "cb24209a5a887d3fe34b873da4b7fa437c4f3e7b775c87fe312ae4aaf9579099"
+    },
+    
     "arenas/fga46_local/art/b51_valley.png": {
       "size": 3177467,
       "sha256": "b718c4ebf2700961e31261d22e73ea2871b5746a61db87f3065d8319651b6208"
